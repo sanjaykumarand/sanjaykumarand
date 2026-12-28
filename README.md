@@ -18,7 +18,7 @@ Pursuing B.Tech IT 3rd Year at Vel Tech Multi Tech Dr.Rangarajan Dr.Sakunthala E
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-panel-dark.svg">
-  <img alt="Project tiles: C-RAG_AI_Agent, Python; AI_Attendance_CheckIn, Java, 4 stars; docker-jenkin-app, JavaScript, 4 stars; Amazon-ML-Hackathon-2026, Python, 4 stars." src="./assets/bento-panel-light.svg" width="100%">
+  <img alt="Project tiles: C-RAG_AI_Agent, Python; AI_Attendance_CheckIn, Java, 4 stars; docker-jenkin-app, JavaScript, 4 stars; Amazon-ML-Hackathon-2026, Python, 4 Stars." src="./assets/bento-panel-light.svg" width="100%">
 </picture>
 </p>
 
