@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-hero-dark.svg">
-  <img alt="Tiles about Sanjay Kumaran D: 406 contributions in the last year on 78 active days, a best streak of 6 days, 97 stars, 11 followers, on GitHub since 2025. Languages: Jupyter Notebook 85%, Java 8%, CSS 5%, Python 2%, HTML 0%." src="./assets/bento-hero-light.svg" width="100%">
+  <img alt="Tiles about Sanjay Kumaran D: 429 contributions in the last year on 78 active days, a best streak of 6 days, 97 stars, 11 followers, on GitHub since 2025. Languages: Jupyter Notebook 85%, Java 8%, CSS 5%, Python 2%, HTML 0%." src="./assets/bento-hero-light.svg" width="100%">
 </picture>
 </p>
 
