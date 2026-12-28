@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-<p align="center"><b>Sanjay Kumaran D</b><br>Chase your Dreams 💭, Make it Real ❕</p>
+<p align="center"><b>Sanjay Kumaran D</b><br>Chase your Dreams 💭, Make it Real❕</p>
 
 <p align="center"><a href="https://sanjaykumaran.vercel.app/"><img src="./assets/links/website.svg" alt="sanjaykumaran.vercel.app" height="28"></a> <a href="mailto:sanjaykumaran6907@gmail.com"><img src="./assets/links/email.svg" alt="sanjaykumaran6907@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/sanjaykumarand"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="https://leetcode.com/u/sanjaykumarand/"><img src="./assets/links/leetcode.svg" alt="LeetCode" height="28"></a> <a href="https://www.hackerrank.com/profile/sanjaykumarand"><img src="./assets/links/hackerrank.svg" alt="HackerRank" height="28"></a></p>
 
