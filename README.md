@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-hero-dark.svg">
-  <img alt="Tiles about Sanjay Kumaran D: 405 contributions in the last year on 77 active days, a best streak of 6 days, 97 stars, 11 followers, on GitHub since 2025. Languages: Jupyter Notebook 85%, Java 8%, CSS 5%, Python 2%, HTML 0%." src="./assets/bento-hero-light.svg" width="100%">
+  <img alt="Tiles about Sanjay Kumaran D: 406 contributions in the last year on 78 active days, a best streak of 6 days, 97 stars, 11 followers, on GitHub since 2025. Languages: Jupyter Notebook 85%, Java 8%, CSS 5%, Python 2%, HTML 0%." src="./assets/bento-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -18,14 +18,18 @@ Pursuing B.Tech IT 3rd Year at Vel Tech Multi Tech Dr.Rangarajan Dr.Sakunthala E
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-panel-dark.svg">
-  <img alt="Project tiles: AI_Attendance_CheckIn, Java, 4 stars; Amazon-ML-Hackathon-2026, Python, 4 stars." src="./assets/bento-panel-light.svg" width="100%">
+  <img alt="Project tiles: C-RAG_AI_Agent, Python; AI_Attendance_CheckIn, Java, 4 stars; docker-jenkin-app, JavaScript, 4 stars; Amazon-ML-Hackathon-2026, Python, 4 stars." src="./assets/bento-panel-light.svg" width="100%">
 </picture>
 </p>
 
 #### Links and details
 
+- **[C-RAG_AI_Agent](https://github.com/sanjaykumarand/C-RAG_AI_Agent)**  
+  <sub>Python</sub>
 - **[AI_Attendance_CheckIn](https://github.com/sanjaykumarand/AI_Attendance_CheckIn)**  
   <sub>Java · ★ 4</sub>
+- **[docker-jenkin-app](https://github.com/sanjaykumarand/docker-jenkin-app)**  
+  <sub>JavaScript · ★ 4</sub>
 - **[Amazon-ML-Hackathon-2026](https://github.com/sanjaykumarand/Amazon-ML-Hackathon-2026)** · This Hackathon Presented by AGS Team  
   <sub>Python · ★ 4</sub>
 
