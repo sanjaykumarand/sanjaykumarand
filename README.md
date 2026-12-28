@@ -11,7 +11,7 @@
 
 Pursuing B.Tech IT 3rd year at Vel Tech Multi Tech Dr.Rangarajan Dr.Sakunthala Engineering College
 
-**Now:** Emerging AI Engineer | Google Firebase Cloud | RAG | Full Stack Developer | Maven | Docker | Ubuntu Server | Training existing AI Models
+**Now:** Emerging AI Engineer | Google Firebase Cloud | RAG | Full Stack Developer | Maven | Docker | Ubuntu Server | Training existing AI models
 
 #### Projects
 
