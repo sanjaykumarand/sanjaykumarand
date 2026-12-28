@@ -28,7 +28,7 @@ Pursuing B.Tech IT 3rd Year at Vel Tech Multi Tech Dr.Rangarajan Dr.Sakunthala E
   <sub>Python</sub>
 - **[AI_Attendance_CheckIn](https://github.com/sanjaykumarand/AI_Attendance_CheckIn)**  
   <sub>Java · ★ 4</sub>
-- **[docker-jenkin-app](https://github.com/sanjaykumarand/docker-jenkin-app)**  
+- **[Docker-Jenkin-App](https://github.com/sanjaykumarand/docker-jenkin-app)**  
   <sub>JavaScript · ★ 4</sub>
 - **[Amazon-ML-Hackathon-2026](https://github.com/sanjaykumarand/Amazon-ML-Hackathon-2026)** · This Hackathon Presented by AGS Team  
   <sub>Python · ★ 4</sub>
