@@ -9,7 +9,7 @@
 
 <p align="center"><a href="https://sanjaykumaran.vercel.app/"><img src="./assets/links/website.svg" alt="sanjaykumaran.vercel.app" height="28"></a> <a href="mailto:sanjaykumaran6907@gmail.com"><img src="./assets/links/email.svg" alt="sanjaykumaran6907@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/sanjaykumarand"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="https://leetcode.com/u/sanjaykumarand/"><img src="./assets/links/leetcode.svg" alt="LeetCode" height="28"></a> <a href="https://www.hackerrank.com/profile/sanjaykumarand"><img src="./assets/links/hackerrank.svg" alt="HackerRank" height="28"></a></p>
 
-Pursuing B.Tech IT 3rd Year at Vel Tech Multi Tech Dr.Rangarajan Dr.Sakunthala Engineering College
+Pursuing B.Tech IT 3rd year at Vel Tech Multi Tech Dr.Rangarajan Dr.Sakunthala Engineering College
 
 **Now:** Emerging AI Engineer | Google Firebase Cloud | RAG | Full Stack Developer | Maven | Docker | Ubuntu Server | Training existing AI Models
 
